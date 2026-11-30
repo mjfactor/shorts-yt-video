@@ -143,7 +143,7 @@ Per-niche (prefix wins over the bare fallback, per `niches/base.py env_*`).
   `STORY_NARRATOR_GENDER_MODE`
 - `STORY_MODELS` (script models; bare `GEMINI_MODELS` overrides the whole pool)
 - `STORY_BG_DIR` (`assets/backgrounds` — the **only** background source) and
-  `STORY_BG_SINGLE_SPEED` (1.8, playback speed of the single continuous take)
+  `STORY_BG_SINGLE_SPEED` (1.0, playback speed of the single continuous take)
 - Audio bed: `STORY_BGM_DIR` (`assets/background-musics`), `STORY_BGM_GLOB`
   (`bgm*.mp3`), `STORY_BGM_VOLUME`, `STORY_BED_PATH`, `STORY_MIX_GAIN_DB`
 - Captions + card: `STORY_CAPTION_UPPER`, `STORY_ASS_FONTSIZE`,

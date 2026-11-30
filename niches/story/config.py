@@ -108,9 +108,9 @@ class StoryConfig(NicheConfig):
     # Clip source: the only background footage source is this folder.
     # An empty folder is a hard render failure, never a silent fallback.
     bg_dir: str = "assets/backgrounds"
-    # Playback speed for the local background take(s) (default 1.8x,
-    # a mild nudge that keeps the footage moving without over-speding it).
-    bg_single_speed: float = 1.8
+    # Playback speed for the local background take(s) (default 1.0x =
+    # normal speed; raise above 1.0 for a subtle motion boost).
+    bg_single_speed: float = 1.0
     # Which clip each video starts on: "rotate" (default) walks the pool in
     # filename order keyed on video_number, so consecutive uploads use
     # consecutive clips and wrap around; "random" shuffles instead. The
@@ -308,7 +308,7 @@ class StoryConfig(NicheConfig):
             card_shares=env_str("CARD_SHARES", "930+", "STORY_") or "930+",
             card_show_reactions=env_bool("CARD_SHOW_REACTIONS", True, "STORY_"),
             bg_dir=env_str("BG_DIR", "assets/backgrounds", "STORY_") or "assets/backgrounds",
-            bg_single_speed=max(0.2, env_float("BG_SINGLE_SPEED", 1.8,
+            bg_single_speed=max(0.2, env_float("BG_SINGLE_SPEED", 1.0,
                                                "STORY_")),
             bg_select=(env_str("BG_SELECT", "rotate", "STORY_").strip().lower()
                        or "rotate"),

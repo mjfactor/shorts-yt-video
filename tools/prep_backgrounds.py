@@ -239,8 +239,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out-dir", default=None,
                     help="output dir (default assets/backgrounds)")
     ap.add_argument("--speed", type=float, default=1.8,
-                    help="renderer playback speed the window must cover "
-                         "(default 1.8, matches STORY_BG_SINGLE_SPEED)")
+                    help="source-window multiplier: required source seconds "
+                         "= output seconds * speed (default 1.8; keep >= the "
+                         "renderer's STORY_BG_SINGLE_SPEED so clips outlast "
+                         "the render and keep random start offsets)")
     ap.add_argument("--output-seconds", type=float, default=110.0,
                     help="rendered output length to cover (default 110)")
     ap.add_argument("--max-seconds", type=float, default=DEFAULT_MAX_SECONDS,

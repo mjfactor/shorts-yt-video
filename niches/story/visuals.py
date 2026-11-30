@@ -638,7 +638,7 @@ def build_visuals(content: Content, narration: NarrationResult,
     # is used), concatenated back into a single track. A broken clip warns
     # and the next in the order is tried; when EVERY clip fails the run
     # stops hard — there is no other background source.
-    speed = float(getattr(cfg, "bg_single_speed", 1.8) or 1.8)
+    speed = float(getattr(cfg, "bg_single_speed", 1.0) or 1.0)
     video_number = int(content.extras.get("video_number") or 0)
     select = str(getattr(cfg, "bg_select", "rotate") or "rotate")
     segments = max(0, int(getattr(cfg, "bg_segments", 0) or 0))
