@@ -1,34 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-08_131043",
-      "title": "My best friend auctioned my rare collection 🖼️😲 #shorts",
-      "niche": "story",
-      "tags": [
-        "friendship",
-        "betrayal",
-        "storytime",
-        "drama",
-        "confession"
-      ],
-      "videoId": "ERsWpMI4Wqg",
-      "tiktokBufferPostId": "6ac798d1e63932e2c5a2be56",
-      "used_ids": [],
-      "narration": "My best friend auctioned my rare collection. I honestly thought he was just helping me move into my new apartment while I was away for a long weekend. I left my vintage movie poster collection in his ",
-      "premise": "My best friend auctioned my rare collection. I honestly thought he was just helping me move into my new apartment while I was away for a long weekend. I left my vintage movie poster collection in his ",
-      "key_words": [
-        "collection",
-        "friendship",
-        "betrayal",
-        "posters",
-        "auction"
-      ],
-      "skeleton": "",
-      "topic": "friendship",
-      "topic_source": "genre-rotation",
-      "narratorGender": "male"
-    },
-    {
       "date": "2026-10-08_231213",
       "title": "My husband left his fitness tracker on 🏃‍♂️📱 #shorts",
       "niche": "story",
@@ -3367,6 +3339,37 @@
       "narratorGender": "male",
       "words": 508,
       "duration": 114.98
+    },
+    {
+      "date": "2026-12-03_191014",
+      "title": "My Roommate Fixed My Front Door 🚪🔨 #shorts",
+      "niche": "story",
+      "tags": [
+        "roommate",
+        "door",
+        "lock",
+        "apartment",
+        "story"
+      ],
+      "videoId": "pWpXuxR7TNY",
+      "tiktokBufferPostId": "6b11c0146a0df8c962b14a2c",
+      "used_ids": [],
+      "narration": "My roommate repaired my heavy oak door. I only discovered the change when I came home late on Tuesday night and my key refused to turn in the deadbolt. Leo and I have rented this small duplex together",
+      "premise": "My roommate repaired my heavy oak door. I only discovered the change when I came home late on Tuesday night and my key refused to turn in the deadbolt. Leo and I have rented this small duplex together",
+      "key_words": [
+        "roommate",
+        "door",
+        "lock",
+        "landlord",
+        "lease",
+        "key"
+      ],
+      "skeleton": "",
+      "topic": "roommate",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 467,
+      "duration": 110.12
     }
   ]
 }
