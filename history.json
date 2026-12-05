@@ -1,35 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-09_125738",
-      "title": "My trainer billed me for his lunch 🥗💸 #shorts",
-      "niche": "story",
-      "tags": [
-        "entitled",
-        "gymlife",
-        "scam",
-        "trainer",
-        "storytime"
-      ],
-      "videoId": "mvOJ1L2UVFo",
-      "tiktokBufferPostId": "6ac8e636c22cbf9dd502de0b",
-      "used_ids": [],
-      "narration": "My personal trainer billed me for his lunch. I have been working with this guy, Dave, for about six months now. He is usually pretty intense but honestly, he gets results. Last week, we finished a ses",
-      "premise": "My personal trainer billed me for his lunch. I have been working with this guy, Dave, for about six months now. He is usually pretty intense but honestly, he gets results. Last week, we finished a ses",
-      "key_words": [
-        "trainer",
-        "gym",
-        "invoice",
-        "lunch",
-        "scam",
-        "money"
-      ],
-      "skeleton": "trainer|money",
-      "topic": "entitled",
-      "topic_source": "genre-rotation",
-      "narratorGender": "male"
-    },
-    {
       "date": "2026-10-09_165250",
       "title": "My neighbor keeps trimming my backyard hedges 🌳✂️ #shorts",
       "niche": "story",
@@ -3373,6 +3344,37 @@
       "narratorGender": "male",
       "words": 427,
       "duration": 108.95
+    },
+    {
+      "date": "2026-12-05_002211",
+      "title": "My Neighbor Borrowed My Sewing Machine 🧵😬 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "sewing",
+        "trust",
+        "apartment",
+        "story"
+      ],
+      "videoId": "XeqqZzIwoZ8",
+      "tiktokBufferPostId": "6b135b98440ea31429476a37",
+      "used_ids": [],
+      "narration": "My neighbor borrowed my sewing machine. Dana lives in the unit across the hall from me, and she knocked on my door with a worried look on her face. She asked if she could borrow my heavy-duty machine ",
+      "premise": "My neighbor borrowed my sewing machine. Dana lives in the unit across the hall from me, and she knocked on my door with a worried look on her face. She asked if she could borrow my heavy-duty machine ",
+      "key_words": [
+        "neighbor",
+        "sewing",
+        "machine",
+        "hallway",
+        "trust",
+        "apartment"
+      ],
+      "skeleton": "",
+      "topic": "social-media",
+      "topic_source": "genre-rotation",
+      "narratorGender": "female",
+      "words": 489,
+      "duration": 105.32
     }
   ]
 }
