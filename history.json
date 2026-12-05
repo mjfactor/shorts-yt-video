@@ -1,35 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-09_165250",
-      "title": "My neighbor keeps trimming my backyard hedges 🌳✂️ #shorts",
-      "niche": "story",
-      "tags": [
-        "neighbor",
-        "drama",
-        "storytime",
-        "petty",
-        "home"
-      ],
-      "videoId": "cL2KrCWIhEQ",
-      "tiktokBufferPostId": "6ac91dd7a5e49fef9bbd311f",
-      "used_ids": [],
-      "narration": "My neighbor keeps trimming my backyard hedges. It started about three months ago when I noticed my prized privet bushes looking a bit too perfect. I honestly thought I was losing my mind. I usually sp",
-      "premise": "My neighbor keeps trimming my backyard hedges. It started about three months ago when I noticed my prized privet bushes looking a bit too perfect. I honestly thought I was losing my mind. I usually sp",
-      "key_words": [
-        "neighbor",
-        "hedges",
-        "property",
-        "pruning",
-        "camera",
-        "dispute"
-      ],
-      "skeleton": "",
-      "topic": "neighbor",
-      "topic_source": "genre-rotation",
-      "narratorGender": "male"
-    },
-    {
       "date": "2026-10-09_223015",
       "title": "My makeup artist skipped my wedding morning 💄👰 #shorts",
       "niche": "story",
@@ -3375,6 +3346,38 @@
       "narratorGender": "female",
       "words": 489,
       "duration": 105.32
+    },
+    {
+      "date": "2026-12-05_145304",
+      "title": "My neighbor borrowed my car battery 🚗🔋 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "revenge",
+        "cars",
+        "story",
+        "drama"
+      ],
+      "videoId": "c5z6E0fa5yY",
+      "tiktokBufferPostId": "6b14277ea0f36ef161ea0322",
+      "used_ids": [],
+      "narration": "My neighbor borrowed my car battery. Kevin knocked on my door while I was eating dinner. He looked frantic and explained that his own sedan had a dead starter module and he needed to drive his elderly",
+      "premise": "My neighbor borrowed my car battery. Kevin knocked on my door while I was eating dinner. He looked frantic and explained that his own sedan had a dead starter module and he needed to drive his elderly",
+      "key_words": [
+        "neighbor",
+        "battery",
+        "garage",
+        "car",
+        "workbench",
+        "socket",
+        "delivery"
+      ],
+      "skeleton": "",
+      "topic": "petty-revenge",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 468,
+      "duration": 104.06
     }
   ]
 }
