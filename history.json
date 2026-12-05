@@ -1,35 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-09_223015",
-      "title": "My makeup artist skipped my wedding morning 💄👰 #shorts",
-      "niche": "story",
-      "tags": [
-        "wedding",
-        "drama",
-        "scam",
-        "makeup",
-        "storytime"
-      ],
-      "videoId": "bKyMakSJxxE",
-      "tiktokBufferPostId": "6ac96c42b07d37ac97532833",
-      "used_ids": [],
-      "narration": "My makeup artist skipped my wedding morning. I sat in my robe staring at the empty chair in my hotel suite while the clock ticked past nine. We had a contract signed six months in advance. She was sup",
-      "premise": "My makeup artist skipped my wedding morning. I sat in my robe staring at the empty chair in my hotel suite while the clock ticked past nine. We had a contract signed six months in advance. She was sup",
-      "key_words": [
-        "makeup",
-        "wedding",
-        "deposit",
-        "betrayal",
-        "contract",
-        "bank"
-      ],
-      "skeleton": "",
-      "topic": "wedding",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female"
-    },
-    {
       "date": "2026-10-10_052500",
       "title": "My Roommate Rented Out My Closet 🚪💸 #shorts",
       "niche": "story",
@@ -3378,6 +3349,36 @@
       "narratorGender": "male",
       "words": 468,
       "duration": 104.06
+    },
+    {
+      "date": "2026-12-05_233643",
+      "title": "My Friend Borrowed My Family Safe 🔐📦 #shorts",
+      "niche": "story",
+      "tags": [
+        "aita",
+        "storytime",
+        "friendship",
+        "drama",
+        "secrets"
+      ],
+      "videoId": "66NivaG_i0E",
+      "tiktokBufferPostId": "6b14a29a1c202fc1dc35c711",
+      "used_ids": [],
+      "narration": "My friend borrowed my family safe. Marcus needed somewhere secure to store his grandmother's vintage silverware set while his kitchen underwent emergency repairs last month. Since we have known each o",
+      "premise": "My friend borrowed my family safe. Marcus needed somewhere secure to store his grandmother's vintage silverware set while his kitchen underwent emergency repairs last month. Since we have known each o",
+      "key_words": [
+        "safe",
+        "friend",
+        "deeds",
+        "archive",
+        "apartment"
+      ],
+      "skeleton": "",
+      "topic": "AITA",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 520,
+      "duration": 126.53
     }
   ]
 }
