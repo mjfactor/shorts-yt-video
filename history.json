@@ -1,35 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-10_060717",
-      "title": "My uncle hid my inheritance in a guitar 🎸 #shorts",
-      "niche": "story",
-      "tags": [
-        "inheritance",
-        "family",
-        "secrets",
-        "money",
-        "revenge"
-      ],
-      "videoId": "JA88purNf1I",
-      "tiktokBufferPostId": null,
-      "used_ids": [],
-      "narration": "My uncle hid my inheritance in a guitar. He passed away last November and left me his old beat up Gibson acoustic. I brought it home and honestly just shoved it into the back of my bedroom closet. Thr",
-      "premise": "My uncle hid my inheritance in a guitar. He passed away last November and left me his old beat up Gibson acoustic. I brought it home and honestly just shoved it into the back of my bedroom closet. Thr",
-      "key_words": [
-        "uncle",
-        "inheritance",
-        "guitar",
-        "checks",
-        "cousin",
-        "bank"
-      ],
-      "skeleton": "",
-      "topic": "inheritance",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female"
-    },
-    {
       "date": "2026-10-10_121529",
       "title": "My babysitter charged me overtime while sleeping 🍼😡 #shorts",
       "niche": "story",
@@ -3381,6 +3352,37 @@
       "narratorGender": "male",
       "words": 438,
       "duration": 98.04
+    },
+    {
+      "date": "2026-12-06_234409",
+      "title": "My Coworker Deleted My Backup SPREADSHEET 📊😬 #shorts",
+      "niche": "story",
+      "tags": [
+        "workplace",
+        "office",
+        "colleague",
+        "spreadsheet",
+        "drama"
+      ],
+      "videoId": "7y3fknDFxw8",
+      "tiktokBufferPostId": "6b15f51916d4a81b5affe055",
+      "used_ids": [],
+      "narration": "My Coworker Deleted My Backup SPREADSHEET. I only found out on Wednesday morning when the inventory audit team stopped by my desk and asked why all our regional figures showed zero. Aaron sits in the ",
+      "premise": "My Coworker Deleted My Backup SPREADSHEET. I only found out on Wednesday morning when the inventory audit team stopped by my desk and asked why all our regional figures showed zero. Aaron sits in the ",
+      "key_words": [
+        "spreadsheet",
+        "coworker",
+        "inventory",
+        "server",
+        "backup",
+        "audit"
+      ],
+      "skeleton": "",
+      "topic": "workplace",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 490,
+      "duration": 110.24
     }
   ]
 }
