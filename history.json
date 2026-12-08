@@ -1,35 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-10_212635",
-      "title": "My coworker stole my chair every single day 💺😡 #shorts",
-      "niche": "story",
-      "tags": [
-        "revenge",
-        "office",
-        "work",
-        "petty",
-        "drama"
-      ],
-      "videoId": "mlxJWayZP2g",
-      "tiktokBufferPostId": "6acaaf4ed9cab260a7d9f297",
-      "used_ids": [],
-      "narration": "My coworker stole my chair every single day. I work in an office where we have those ergonomic desk chairs with adjustable lumbar support. Honestly, they are the only thing keeping my back from aching",
-      "premise": "My coworker stole my chair every single day. I work in an office where we have those ergonomic desk chairs with adjustable lumbar support. Honestly, they are the only thing keeping my back from aching",
-      "key_words": [
-        "coworker",
-        "chair",
-        "office",
-        "revenge",
-        "desk",
-        "clerk"
-      ],
-      "skeleton": "",
-      "topic": "petty-revenge",
-      "topic_source": "genre-rotation",
-      "narratorGender": "male"
-    },
-    {
       "date": "2026-10-11_122923",
       "title": "My neighbor stole my custom porch light 💡😡 #shorts",
       "niche": "story",
@@ -3385,6 +3356,37 @@
       "narratorGender": "male",
       "words": 434,
       "duration": 104.61
+    },
+    {
+      "date": "2026-12-08_055345",
+      "title": "My neighbor borrowed my recipe box 📖🤫 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "recipes",
+        "borrowed",
+        "catering",
+        "betrayal"
+      ],
+      "videoId": "V1CUIv2yiy8",
+      "tiktokBufferPostId": "6b179cd6ee2d0d488215c1b8",
+      "used_ids": [],
+      "narration": "My neighbor borrowed my recipe box. Sandra lives on the corner and runs a home catering side hustle. She asked to borrow my grandmother's recipe cards for a weekend family reunion menu she was plannin",
+      "premise": "My neighbor borrowed my recipe box. Sandra lives on the corner and runs a home catering side hustle. She asked to borrow my grandmother's recipe cards for a weekend family reunion menu she was plannin",
+      "key_words": [
+        "neighbor",
+        "recipe",
+        "box",
+        "catering",
+        "trust",
+        "pastry"
+      ],
+      "skeleton": "",
+      "topic": "never-again",
+      "topic_source": "genre-rotation",
+      "narratorGender": "female",
+      "words": 438,
+      "duration": 100.83
     }
   ]
 }
