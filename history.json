@@ -1,34 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-12_150155",
-      "title": "My boss locked me out of the breakroom 🏢☕ #shorts",
-      "niche": "story",
-      "tags": [
-        "workplace",
-        "office",
-        "drama",
-        "story",
-        "petty"
-      ],
-      "videoId": "O7uuEYaQIxI",
-      "tiktokBufferPostId": "6accf83ee506958eb5c52720",
-      "used_ids": [],
-      "narration": "My boss locked me out of the breakroom. I honestly thought it was a temporary mistake when I grabbed the brass handle on Tuesday morning and found it completely dead bolted from the inside. We had bee",
-      "premise": "My boss locked me out of the breakroom. I honestly thought it was a temporary mistake when I grabbed the brass handle on Tuesday morning and found it completely dead bolted from the inside. We had bee",
-      "key_words": [
-        "boss",
-        "breakroom",
-        "handbook",
-        "office",
-        "manager"
-      ],
-      "skeleton": "",
-      "topic": "workplace",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female"
-    },
-    {
       "date": "2026-10-13_120126",
       "title": "My partner started charging me for dates 💸💔 #shorts",
       "niche": "story",
@@ -3389,6 +3361,37 @@
       "narratorGender": "male",
       "words": 446,
       "duration": 107.7
+    },
+    {
+      "date": "2026-12-10_213653",
+      "title": "My Neighbor Took My Porch Delivery 📦😬 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "delivery",
+        "apartment",
+        "brakes",
+        "story"
+      ],
+      "videoId": "jguIXRcPs7w",
+      "tiktokBufferPostId": "6b1b1d3a699ba699247fb61d",
+      "used_ids": [],
+      "narration": "My neighbor took my porch delivery. I only found out when the shipping courier sent me a photo proof showing my heavy cardboard box resting against the wrong front door down the hall. Marcus lives in ",
+      "premise": "My neighbor took my porch delivery. I only found out when the shipping courier sent me a photo proof showing my heavy cardboard box resting against the wrong front door down the hall. Marcus lives in ",
+      "key_words": [
+        "neighbor",
+        "delivery",
+        "brakes",
+        "apartment",
+        "hallway",
+        "hardware"
+      ],
+      "skeleton": "",
+      "topic": "money",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 467,
+      "duration": 108.63
     }
   ]
 }
