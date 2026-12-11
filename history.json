@@ -1,35 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-13_120126",
-      "title": "My partner started charging me for dates 💸💔 #shorts",
-      "niche": "story",
-      "tags": [
-        "relationship",
-        "dating",
-        "money",
-        "drama",
-        "story"
-      ],
-      "videoId": "1P6uD5EgeFQ",
-      "tiktokBufferPostId": "6ace2221247734bd9136ae49",
-      "used_ids": [],
-      "narration": "My partner started charging me for dates. It honestly felt like a total punch to the gut when I saw the invoice on my phone after our third anniversary dinner. We had been dating for two years and alw",
-      "premise": "My partner started charging me for dates. It honestly felt like a total punch to the gut when I saw the invoice on my phone after our third anniversary dinner. We had been dating for two years and alw",
-      "key_words": [
-        "partner",
-        "invoice",
-        "budget",
-        "dinner",
-        "money",
-        "breakup"
-      ],
-      "skeleton": "unknown|money",
-      "topic": "relationship",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female"
-    },
-    {
       "date": "2026-10-13_135637",
       "title": "My barber botched my hair ✂️🤦‍♂️ #shorts",
       "niche": "story",
@@ -3392,6 +3363,37 @@
       "narratorGender": "male",
       "words": 467,
       "duration": 108.63
+    },
+    {
+      "date": "2026-12-11_223847",
+      "title": "My Friend Borrowed My Spare Office Key 🔑👔 #shorts",
+      "niche": "story",
+      "tags": [
+        "friendship",
+        "work",
+        "trust",
+        "betrayal",
+        "office"
+      ],
+      "videoId": "mznWd_YGkL4",
+      "tiktokBufferPostId": "6b1c7d6c753ad83a1a4864dd",
+      "used_ids": [],
+      "narration": "My friend borrowed my spare office key. Leo and I have been close since university, and he recently started a new consulting gig that required him to work late hours in the city. He asked to borrow my",
+      "premise": "My friend borrowed my spare office key. Leo and I have been close since university, and he recently started a new consulting gig that required him to work late hours in the city. He asked to borrow my",
+      "key_words": [
+        "friend",
+        "office",
+        "key",
+        "files",
+        "trust",
+        "contract"
+      ],
+      "skeleton": "",
+      "topic": "friendship",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 428,
+      "duration": 96.02
     }
   ]
 }
