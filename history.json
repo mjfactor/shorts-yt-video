@@ -1,35 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-13_135637",
-      "title": "My barber botched my hair ✂️🤦‍♂️ #shorts",
-      "niche": "story",
-      "tags": [
-        "storytime",
-        "badhaircut",
-        "barberfail",
-        "pettyrevenge",
-        "awkward"
-      ],
-      "videoId": "UsneRAqS8JU",
-      "tiktokBufferPostId": "6ace3a761077be9dba27bf25",
-      "used_ids": [],
-      "narration": "My barber completely butchered my hair. I sat in the vinyl chair at the corner shop downtown and watched clumps of dark brown hair fall onto the linoleum floor. I had simply asked for a basic trim aro",
-      "premise": "My barber completely butchered my hair. I sat in the vinyl chair at the corner shop downtown and watched clumps of dark brown hair fall onto the linoleum floor. I had simply asked for a basic trim aro",
-      "key_words": [
-        "barber",
-        "haircut",
-        "clippers",
-        "shop",
-        "mirror",
-        "refund"
-      ],
-      "skeleton": "",
-      "topic": "never-again",
-      "topic_source": "genre-rotation",
-      "narratorGender": "male"
-    },
-    {
       "date": "2026-10-13_222944",
       "title": "My mom sold my childhood home secretly 🏠💔 #shorts",
       "niche": "story",
@@ -3394,6 +3365,37 @@
       "narratorGender": "male",
       "words": 428,
       "duration": 96.02
+    },
+    {
+      "date": "2026-12-12_211500",
+      "title": "My Partner Used My Credit Card Secretly 💳🤫 #shorts",
+      "niche": "story",
+      "tags": [
+        "betrayal",
+        "finance",
+        "relationship",
+        "discovery",
+        "drama"
+      ],
+      "videoId": "VpepoWzRCpk",
+      "tiktokBufferPostId": "6b1dbbd1bc9ba00e328c087b",
+      "used_ids": [],
+      "narration": "My partner used my credit card secretly. Sarah and I have been living together for two years, and we have always kept our finances strictly separate to avoid any potential arguments. I only found out ",
+      "premise": "My partner used my credit card secretly. Sarah and I have been living together for two years, and we have always kept our finances strictly separate to avoid any potential arguments. I only found out ",
+      "key_words": [
+        "partner",
+        "credit",
+        "furniture",
+        "betrayal",
+        "money",
+        "lease"
+      ],
+      "skeleton": "",
+      "topic": "cheating",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 439,
+      "duration": 98.34
     }
   ]
 }
