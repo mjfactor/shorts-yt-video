@@ -1,35 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-13_222944",
-      "title": "My mom sold my childhood home secretly 🏠💔 #shorts",
-      "niche": "story",
-      "tags": [
-        "family",
-        "secrets",
-        "betrayal",
-        "home",
-        "memories"
-      ],
-      "videoId": "kc0CVCAiOT0",
-      "tiktokBufferPostId": "6aceb2a22cd196ed6fd114ab",
-      "used_ids": [],
-      "narration": "My mom sold my childhood home secretly. I honestly thought she was just clearing out some old clutter when she asked me to come over last Sunday. The driveway was packed with boxes and a strange truck",
-      "premise": "My mom sold my childhood home secretly. I honestly thought she was just clearing out some old clutter when she asked me to come over last Sunday. The driveway was packed with boxes and a strange truck",
-      "key_words": [
-        "home",
-        "mother",
-        "secret",
-        "memories",
-        "developer",
-        "house"
-      ],
-      "skeleton": "",
-      "topic": "family",
-      "topic_source": "genre-rotation",
-      "narratorGender": "male"
-    },
-    {
       "date": "2026-10-14_021554",
       "title": "My brother stole my wedding fund 💸💍 #shorts",
       "niche": "story",
@@ -3396,6 +3367,37 @@
       "narratorGender": "male",
       "words": 439,
       "duration": 98.34
+    },
+    {
+      "date": "2026-12-13_203541",
+      "title": "My Boss Used My Private Travel Points ✈️💸 #shorts",
+      "niche": "story",
+      "tags": [
+        "workplace",
+        "entitled",
+        "betrayal",
+        "career",
+        "boundaries"
+      ],
+      "videoId": "bT25vLBx-p4",
+      "tiktokBufferPostId": "6b1f0319409ff95798910295",
+      "used_ids": [],
+      "narration": "My boss used my private travel points. I only found out when I tried to book a flight for my anniversary trip and the airline website showed my balance was zero. We have worked in the same department ",
+      "premise": "My boss used my private travel points. I only found out when I tried to book a flight for my anniversary trip and the airline website showed my balance was zero. We have worked in the same department ",
+      "key_words": [
+        "boss",
+        "points",
+        "airline",
+        "theft",
+        "work",
+        "trust"
+      ],
+      "skeleton": "",
+      "topic": "entitled",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 448,
+      "duration": 102.62
     }
   ]
 }
