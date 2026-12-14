@@ -1,35 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-14_021554",
-      "title": "My brother stole my wedding fund 💸💍 #shorts",
-      "niche": "story",
-      "tags": [
-        "family",
-        "drama",
-        "money",
-        "betrayal",
-        "law"
-      ],
-      "videoId": "0E1UNnOjxoA",
-      "tiktokBufferPostId": null,
-      "used_ids": [],
-      "narration": "My brother stole my entire wedding fund. I had been saving for three years for my destination ceremony in Italy. I honestly thought the money was safe in a high-yield savings account that I shared wit",
-      "premise": "My brother stole my entire wedding fund. I had been saving for three years for my destination ceremony in Italy. I honestly thought the money was safe in a high-yield savings account that I shared wit",
-      "key_words": [
-        "brother",
-        "wedding",
-        "theft",
-        "savings",
-        "family",
-        "betrayal"
-      ],
-      "skeleton": "",
-      "topic": "family-drama",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female"
-    },
-    {
       "date": "2026-10-14_032609",
       "title": "My bank charged me for having no money 🏦💸 #shorts",
       "niche": "story",
@@ -3398,6 +3369,37 @@
       "narratorGender": "male",
       "words": 448,
       "duration": 102.62
+    },
+    {
+      "date": "2026-12-14_235134",
+      "title": "My Neighbor Borrowed My Lawn Mower 🚜😬 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "mower",
+        "story",
+        "drama",
+        "confession"
+      ],
+      "videoId": "KxXhS-JzeiI",
+      "tiktokBufferPostId": "6b2082e448a3319c5506f111",
+      "used_ids": [],
+      "narration": "My neighbor borrowed my lawn mower. Arthur lives directly across the street and runs a small landscaping side hustle on weekends. He knocked on my door on Friday evening because his commercial rider h",
+      "premise": "My neighbor borrowed my lawn mower. Arthur lives directly across the street and runs a small landscaping side hustle on weekends. He knocked on my door on Friday evening because his commercial rider h",
+      "key_words": [
+        "neighbor",
+        "mower",
+        "lawn",
+        "borrow",
+        "cash",
+        "sale"
+      ],
+      "skeleton": "",
+      "topic": "neighbor",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 459,
+      "duration": 101.6
     }
   ]
 }
