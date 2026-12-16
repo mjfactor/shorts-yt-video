@@ -1,35 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-14_032609",
-      "title": "My bank charged me for having no money 🏦💸 #shorts",
-      "niche": "story",
-      "tags": [
-        "banking",
-        "fees",
-        "finance",
-        "storytime",
-        "money"
-      ],
-      "videoId": "iLV99EVfwOY",
-      "tiktokBufferPostId": null,
-      "used_ids": [],
-      "narration": "My bank charged me for having no money. I checked my balance at an automated teller machine on a rainy Tuesday morning and honestly saw a negative sign. I had exactly zero dollars in my checking accou",
-      "premise": "My bank charged me for having no money. I checked my balance at an automated teller machine on a rainy Tuesday morning and honestly saw a negative sign. I had exactly zero dollars in my checking accou",
-      "key_words": [
-        "bank",
-        "fee",
-        "manager",
-        "account",
-        "money",
-        "refund"
-      ],
-      "skeleton": "unknown|money",
-      "topic": "money",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female"
-    },
-    {
       "date": "2026-10-14_042716",
       "title": "My best friend stole my cat's surgery fund 🐱💸 #shorts",
       "niche": "story",
@@ -3400,6 +3371,36 @@
       "narratorGender": "male",
       "words": 459,
       "duration": 101.6
+    },
+    {
+      "date": "2026-12-16_014318",
+      "title": "My Bridesmaid Lost My Venue Deposit 💒💸 #shorts",
+      "niche": "story",
+      "tags": [
+        "wedding",
+        "bridesmaid",
+        "deposit",
+        "mistake",
+        "friendship"
+      ],
+      "videoId": "BBne_1vrMow",
+      "tiktokBufferPostId": "6b21ee2c15fab30c3c4b1c2f",
+      "used_ids": [],
+      "narration": "My bridesmaid lost my venue deposit. Maya had offered to drop off the cashier check for our autumn garden reception while I was stuck at my nursing shifts last month. She was supposed to hand it direc",
+      "premise": "My bridesmaid lost my venue deposit. Maya had offered to drop off the cashier check for our autumn garden reception while I was stuck at my nursing shifts last month. She was supposed to hand it direc",
+      "key_words": [
+        "bridesmaid",
+        "deposit",
+        "venue",
+        "check",
+        "savings"
+      ],
+      "skeleton": "",
+      "topic": "wedding",
+      "topic_source": "genre-rotation",
+      "narratorGender": "female",
+      "words": 424,
+      "duration": 93.03
     }
   ]
 }
