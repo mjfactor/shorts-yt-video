@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-14_212941",
-      "title": "My neighbor charged me for my own driveway 🚗💸 #shorts",
-      "niche": "story",
-      "tags": [
-        "neighbor",
-        "property",
-        "revenge",
-        "parking",
-        "drama"
-      ],
-      "videoId": "oNeXuEb4ltU",
-      "tiktokBufferPostId": "6acff60ad7ed7764890c6f11",
-      "used_ids": [],
-      "narration": "My neighbor started charging me for my driveway. I stared at the paper tucked under my windshield wiper, feeling honestly confused. It was a formal invoice for three hundred dollars in parking fees fo",
-      "premise": "My neighbor started charging me for my driveway. I stared at the paper tucked under my windshield wiper, feeling honestly confused. It was a formal invoice for three hundred dollars in parking fees fo",
-      "key_words": [
-        "neighbor",
-        "driveway",
-        "invoice",
-        "parking",
-        "property",
-        "surveyor"
-      ],
-      "skeleton": "neighbor|money",
-      "topic": "neighbor",
-      "topic_source": "genre-rotation",
-      "narratorGender": "male",
-      "words": 414,
-      "duration": 106.23
-    },
-    {
       "date": "2026-10-15_111224",
       "title": "My wedding photographer deleted my photos 📷📉 #shorts",
       "niche": "story",
@@ -3399,6 +3368,38 @@
       "narratorGender": "male",
       "words": 426,
       "duration": 89.01
+    },
+    {
+      "date": "2026-12-17_213815",
+      "title": "My Neighbor Borrowed My Power Washer 💦😬 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "revenge",
+        "borrowed",
+        "tools",
+        "petty"
+      ],
+      "videoId": "YsQ-XHvknOo",
+      "tiktokBufferPostId": "6b2458884487d8c9690121be",
+      "used_ids": [],
+      "narration": "My neighbor borrowed my power washer. Derek lives two houses down and stopped by to ask if he could clean his concrete patio before hosting his family reunion. Since Derek had always waved whenever we",
+      "premise": "My neighbor borrowed my power washer. Derek lives two houses down and stopped by to ask if he could clean his concrete patio before hosting his family reunion. Since Derek had always waved whenever we",
+      "key_words": [
+        "neighbor",
+        "power washer",
+        "garage",
+        "hose",
+        "leaf blower",
+        "note",
+        "cash"
+      ],
+      "skeleton": "",
+      "topic": "petty-revenge",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 521,
+      "duration": 119.26
     }
   ]
 }
