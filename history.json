@@ -1,38 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-14_113706",
-      "title": "Neighbor blocked my driveway with his boat 🚤😡 #shorts",
-      "niche": "story",
-      "tags": [
-        "entitled",
-        "neighbor",
-        "towed",
-        "revenge",
-        "story"
-      ],
-      "videoId": "mFL_khmrB44",
-      "tiktokBufferPostId": "6acf6b1dbe984f4200f5f097",
-      "used_ids": [],
-      "narration": "My neighbor blocked my driveway with his boat. I honestly thought it was just a temporary parking mistake when I pulled into my dead-end alley on Tuesday evening. Then I saw the massive blue hull sitt",
-      "premise": "My neighbor blocked my driveway with his boat. I honestly thought it was just a temporary parking mistake when I pulled into my dead-end alley on Tuesday evening. Then I saw the massive blue hull sitt",
-      "key_words": [
-        "neighbor",
-        "boat",
-        "driveway",
-        "tow",
-        "alley",
-        "impound",
-        "note"
-      ],
-      "skeleton": "",
-      "topic": "entitled",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 515,
-      "duration": 110.68
-    },
-    {
       "date": "2026-10-14_212941",
       "title": "My neighbor charged me for my own driveway 🚗💸 #shorts",
       "niche": "story",
@@ -3400,6 +3368,37 @@
       "narratorGender": "male",
       "words": 482,
       "duration": 119.15
+    },
+    {
+      "date": "2026-12-17_120351",
+      "title": "My brother sold my rare guitar 🎸💸 #shorts",
+      "niche": "story",
+      "tags": [
+        "guitar",
+        "family",
+        "trust",
+        "betrayal",
+        "money"
+      ],
+      "videoId": "NkICh2m39TQ",
+      "tiktokBufferPostId": "6b23d226c3c635f74102ff54",
+      "used_ids": [],
+      "narration": "My brother sold my rare guitar. I only found out when I walked into the local vintage shop last Tuesday to browse for new pedals. My brother, Kevin, had asked to borrow my custom acoustic for a weeken",
+      "premise": "My brother sold my rare guitar. I only found out when I walked into the local vintage shop last Tuesday to browse for new pedals. My brother, Kevin, had asked to borrow my custom acoustic for a weeken",
+      "key_words": [
+        "guitar",
+        "brother",
+        "betrayal",
+        "trust",
+        "family",
+        "shop"
+      ],
+      "skeleton": "",
+      "topic": "social-media",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 426,
+      "duration": 89.01
     }
   ]
 }
