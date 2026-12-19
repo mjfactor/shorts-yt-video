@@ -1,38 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-16_110656",
-      "title": "Aunt hid inheritance inside a piano 🎹🧓 #shorts",
-      "niche": "story",
-      "tags": [
-        "inheritance",
-        "piano",
-        "family",
-        "secret",
-        "cash"
-      ],
-      "videoId": "hgMYVBXeAsA",
-      "tiktokBufferPostId": "6ad2079525d13dd62ee28a57",
-      "used_ids": [],
-      "narration": "Aunt hid inheritance inside a piano. She passed away last month and left me her massive upright instrument that sat in her damp parlor. I honestly thought it was just a giant piece of junk weighing hu",
-      "premise": "Aunt hid inheritance inside a piano. She passed away last month and left me her massive upright instrument that sat in her damp parlor. I honestly thought it was just a giant piece of junk weighing hu",
-      "key_words": [
-        "aunt",
-        "piano",
-        "inheritance",
-        "cousin",
-        "cash",
-        "garage",
-        "bank"
-      ],
-      "skeleton": "",
-      "topic": "inheritance",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 440,
-      "duration": 110.18
-    },
-    {
       "date": "2026-10-16_162941",
       "title": "My Gym Locked My Locker Forever 🔐😡 #shorts",
       "niche": "story",
@@ -3401,6 +3369,37 @@
       "narratorGender": "male",
       "words": 431,
       "duration": 108.14
+    },
+    {
+      "date": "2026-12-19_111313",
+      "title": "My Manager Used My Pet's Name 🐾💻 #shorts",
+      "niche": "story",
+      "tags": [
+        "workplace",
+        "drama",
+        "privacy",
+        "secrets",
+        "boundaries"
+      ],
+      "videoId": "vcGPUi7pD6k",
+      "tiktokBufferPostId": "6b26687087352906be1cb6f5",
+      "used_ids": [],
+      "narration": "My manager used my pet's name. I only realized it when I was helping Brenda troubleshoot an access error on her laptop while she was out for a quick lunch. I had to log into the shared admin portal to",
+      "premise": "My manager used my pet's name. I only realized it when I was helping Brenda troubleshoot an access error on her laptop while she was out for a quick lunch. I had to log into the shared admin portal to",
+      "key_words": [
+        "manager",
+        "password",
+        "privacy",
+        "security",
+        "office",
+        "breach"
+      ],
+      "skeleton": "",
+      "topic": "workplace",
+      "topic_source": "genre-rotation",
+      "narratorGender": "female",
+      "words": 435,
+      "duration": 95.66
     }
   ]
 }
