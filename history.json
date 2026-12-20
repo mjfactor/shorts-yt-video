@@ -1,36 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-16_204824",
-      "title": "My Boss Billed Me For The Office Coffee ☕💸 #shorts",
-      "niche": "story",
-      "tags": [
-        "revenge",
-        "office",
-        "work",
-        "boss",
-        "petty"
-      ],
-      "videoId": "Yrkm0k2-B9E",
-      "tiktokBufferPostId": "6ad28fe6c34368e4b092e900",
-      "used_ids": [],
-      "narration": "My boss billed me for the office coffee. I honestly thought it was a joke when the invoice hit my inbox on Friday afternoon. My boss, Dave, had been obsessed with cutting costs lately. He started moni",
-      "premise": "My boss billed me for the office coffee. I honestly thought it was a joke when the invoice hit my inbox on Friday afternoon. My boss, Dave, had been obsessed with cutting costs lately. He started moni",
-      "key_words": [
-        "boss",
-        "invoice",
-        "coffee",
-        "office",
-        "revenge"
-      ],
-      "skeleton": "boss|money",
-      "topic": "petty-revenge",
-      "topic_source": "genre-rotation",
-      "narratorGender": "male",
-      "words": 422,
-      "duration": 95.41
-    },
-    {
       "date": "2026-10-17_043640",
       "title": "My dog walker replaced my pet secretly 🐕💔 #shorts",
       "niche": "story",
@@ -3400,6 +3370,37 @@
       "narratorGender": "male",
       "words": 419,
       "duration": 94.13
+    },
+    {
+      "date": "2026-12-20_112152",
+      "title": "My neighbor rehomed my cat 🐈🏡 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "cat",
+        "rescue",
+        "apartment",
+        "story"
+      ],
+      "videoId": "b3LIyERDLN4",
+      "tiktokBufferPostId": "6b27bc1e425e7504c49ea708",
+      "used_ids": [],
+      "narration": "My neighbor rehomed my cat. I only found out when I walked up my apartment stairs on Sunday night and saw a ceramic food bowl sitting outside her door instead of mine. Clara runs a rescue foster group",
+      "premise": "My neighbor rehomed my cat. I only found out when I walked up my apartment stairs on Sunday night and saw a ceramic food bowl sitting outside her door instead of mine. Clara runs a rescue foster group",
+      "key_words": [
+        "neighbor",
+        "cat",
+        "rescue",
+        "apartment",
+        "adoption",
+        "medication"
+      ],
+      "skeleton": "",
+      "topic": "never-again",
+      "topic_source": "genre-rotation",
+      "narratorGender": "female",
+      "words": 441,
+      "duration": 97.34
     }
   ]
 }
