@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-17_082501",
-      "title": "My Neighbor Stole My Garden Soil 🦝🌱 #shorts",
-      "niche": "story",
-      "tags": [
-        "revenge",
-        "neighbor",
-        "garden",
-        "petty",
-        "story"
-      ],
-      "videoId": "XMF8m9gj2aM",
-      "tiktokBufferPostId": "6ad33317dd83363c4dc34237",
-      "used_ids": [],
-      "narration": "My neighbor stole my garden soil. I honestly thought I was losing my mind when I walked out to my raised beds last Tuesday morning. I found them noticeably lower than they had been the night before, b",
-      "premise": "My neighbor stole my garden soil. I honestly thought I was losing my mind when I walked out to my raised beds last Tuesday morning. I found them noticeably lower than they had been the night before, b",
-      "key_words": [
-        "neighbor",
-        "soil",
-        "garden",
-        "trowel",
-        "tomatoes",
-        "weeds"
-      ],
-      "skeleton": "",
-      "topic": "revenge",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 529,
-      "duration": 116.26
-    },
-    {
       "date": "2026-10-17_102620",
       "title": "My coworker stole my clinic hours 🩺⏰ #shorts",
       "niche": "story",
@@ -3401,6 +3370,38 @@
       "narratorGender": "male",
       "words": 431,
       "duration": 105.53
+    },
+    {
+      "date": "2026-12-21_235436",
+      "title": "My Uncle Sold My Vintage Motorcycle 🏍️💸 #shorts",
+      "niche": "story",
+      "tags": [
+        "family",
+        "motorcycle",
+        "betrayal",
+        "inheritance",
+        "drama"
+      ],
+      "videoId": "u4qNSmcTV2k",
+      "tiktokBufferPostId": "6b29bd3cb3fbd43a639b5749",
+      "used_ids": [],
+      "narration": "My uncle sold my vintage motorcycle. I found out when I walked into the local repair shop on Tuesday afternoon to pick up a spare clutch cable. Greg had been storing the bike in his barn for six month",
+      "premise": "My uncle sold my vintage motorcycle. I found out when I walked into the local repair shop on Tuesday afternoon to pick up a spare clutch cable. Greg had been storing the bike in his barn for six month",
+      "key_words": [
+        "uncle",
+        "motorcycle",
+        "repair",
+        "barn",
+        "inheritance",
+        "collector",
+        "loan"
+      ],
+      "skeleton": "",
+      "topic": "family-drama",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 473,
+      "duration": 101.97
     }
   ]
 }
