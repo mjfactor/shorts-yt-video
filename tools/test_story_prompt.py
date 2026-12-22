@@ -29,6 +29,34 @@ class StoryPromptTests(unittest.TestCase):
         self.assertIn("Every sentence must do at least one job", prompt)
         self.assertIn("GROUNDED & BELIEVABLE", prompt)
 
+    def test_detail_dressing_is_banned_and_stays_out_of_expansions(self):
+        prompt, _ = content.build_prompt([], self.cfg, self.wps)
+        # TONE & VOICE bans minute detail anywhere, not just the opening.
+        self.assertIn("physical, sensory, prop, and setting detail ANYWHERE",
+                      prompt)
+        self.assertIn("Plain language about what happened", prompt)
+        self.assertNotIn("especially in the opening", prompt)
+        # Premise anti-copy ban kept, "identifying details" dropped.
+        self.assertIn("Invent the people and circumstances", prompt)
+        self.assertNotIn("identifying details", prompt)
+        # GROUNDED: plain detail only when the plot needs it; no procedural
+        # machinery enumeration (notarizations/database/video evidence).
+        self.assertIn("at most one or two per story", prompt)
+        self.assertNotIn("notarizations", prompt)
+        self.assertNotIn("database access", prompt)
+        # Clue-planting framing softened.
+        self.assertNotIn("Plant clues before discoveries", prompt)
+        # EXPAND retries must not add new physical detail.
+        error = ValueError("'story_text' out of range")
+        raw = {
+            "card_text": "My sister forgot the spare key",
+            "narration": "My sister forgot the spare key. " * 20,
+        }
+        for repair in (content._length_fix_prompt, content._shape_fix_prompt):
+            with self.subTest(repair=repair.__name__):
+                retry, _ = repair([], self.cfg, self.wps, raw, error)
+                self.assertIn("no new props", retry)
+
     def test_premise_and_voice_come_before_output_format(self):
         prompt, _ = content.build_prompt([], self.cfg, self.wps)
         self.assert_story_guidance(prompt)
