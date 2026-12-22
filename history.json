@@ -1,36 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-17_102620",
-      "title": "My coworker stole my clinic hours 🩺⏰ #shorts",
-      "niche": "story",
-      "tags": [
-        "workplace",
-        "coworker",
-        "schedule",
-        "office",
-        "drama"
-      ],
-      "videoId": "O68AZr5xYoc",
-      "tiktokBufferPostId": null,
-      "used_ids": [],
-      "narration": "My coworker stole my clinic hours. I work as a dental hygienist at a busy family practice downtown. We have four treatment rooms and three permanent hygienists sharing the roster. Mark joined our team",
-      "premise": "My coworker stole my clinic hours. I work as a dental hygienist at a busy family practice downtown. We have four treatment rooms and three permanent hygienists sharing the roster. Mark joined our team",
-      "key_words": [
-        "coworker",
-        "clinic",
-        "hours",
-        "schedule",
-        "manager"
-      ],
-      "skeleton": "",
-      "topic": "workplace",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 512,
-      "duration": 127.85
-    },
-    {
       "date": "2026-10-17_175139",
       "title": "My fiancé forgot our anniversary trip ✈️🤦‍♂️ #shorts",
       "niche": "story",
@@ -3402,6 +3372,36 @@
       "narratorGender": "male",
       "words": 473,
       "duration": 101.97
+    },
+    {
+      "date": "2026-12-22_131016",
+      "title": "My coworker sold my parking spot 🚗💸 #shorts",
+      "niche": "story",
+      "tags": [
+        "workplace",
+        "money",
+        "drama",
+        "trust",
+        "friendship"
+      ],
+      "videoId": "_uJtDEy9G8s",
+      "tiktokBufferPostId": "6b2a78b314c60d827510cf3a",
+      "used_ids": [],
+      "narration": "My coworker sold my parking spot. I only found out when I arrived at the office garage this morning to find a total stranger blocking my assigned space with a bright red sedan. I pay a premium for tha",
+      "premise": "My coworker sold my parking spot. I only found out when I arrived at the office garage this morning to find a total stranger blocking my assigned space with a bright red sedan. I pay a premium for tha",
+      "key_words": [
+        "parking",
+        "coworker",
+        "password",
+        "office",
+        "money"
+      ],
+      "skeleton": "",
+      "topic": "money",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 423,
+      "duration": 89.52
     }
   ]
 }
