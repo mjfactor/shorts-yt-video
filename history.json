@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-17_202422",
-      "title": "My Tailor Lost My Grandfather's Watch ⌚🧵 #shorts",
-      "niche": "story",
-      "tags": [
-        "story",
-        "tailor",
-        "heirloom",
-        "mistake",
-        "family"
-      ],
-      "videoId": "CaxWWR1dPtc",
-      "tiktokBufferPostId": "6ad3daab0a208cb32337e49c",
-      "used_ids": [],
-      "narration": "My tailor lost my grandfather's watch. I brought it into the cramped alterations shop downtown to have the heavy leather strap replaced before my sister's wedding. Mr. Vance took the gold heirloom fro",
-      "premise": "My tailor lost my grandfather's watch. I brought it into the cramped alterations shop downtown to have the heavy leather strap replaced before my sister's wedding. Mr. Vance took the gold heirloom fro",
-      "key_words": [
-        "tailor",
-        "watch",
-        "shop",
-        "grandfather",
-        "wedding",
-        "locker"
-      ],
-      "skeleton": "",
-      "topic": "never-again",
-      "topic_source": "genre-rotation",
-      "narratorGender": "male",
-      "words": 382,
-      "duration": 95.34
-    },
-    {
       "date": "2026-10-18_063139",
       "title": "My Dad Accidentally Traded My Car 🚗📉 #shorts",
       "niche": "story",
@@ -3401,6 +3370,38 @@
       "narratorGender": "male",
       "words": 433,
       "duration": 96.06
+    },
+    {
+      "date": "2026-12-23_125152",
+      "title": "My Neighbor Used My Studio Key 🔑🤫 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "studio",
+        "trust",
+        "apartment",
+        "boundary"
+      ],
+      "videoId": "HxWZ6V8q8Nw",
+      "tiktokBufferPostId": "6b2bc5e8cdc497646c7d41c0",
+      "used_ids": [],
+      "narration": "My neighbor used my studio key. I only discovered it when I walked in early Tuesday morning and smelled fresh turpentine mixed with an expensive brand of linseed oil I never buy myself. Mark lives dow",
+      "premise": "My neighbor used my studio key. I only discovered it when I walked in early Tuesday morning and smelled fresh turpentine mixed with an expensive brand of linseed oil I never buy myself. Mark lives dow",
+      "key_words": [
+        "neighbor",
+        "key",
+        "studio",
+        "apartment",
+        "lock",
+        "art",
+        "trust"
+      ],
+      "skeleton": "",
+      "topic": "cheating",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 457,
+      "duration": 106.64
     }
   ]
 }
