@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-18_063139",
-      "title": "My Dad Accidentally Traded My Car 🚗📉 #shorts",
-      "niche": "story",
-      "tags": [
-        "family",
-        "mistake",
-        "car",
-        "dealership",
-        "drama"
-      ],
-      "videoId": "xSUdeAd3mv4",
-      "tiktokBufferPostId": null,
-      "used_ids": [],
-      "narration": "My dad accidentally traded my car. I got home from my shift at the hospital on Tuesday, expecting to see my silver hatchback parked in the driveway, but the space was empty. I walked into the kitchen ",
-      "premise": "My dad accidentally traded my car. I got home from my shift at the hospital on Tuesday, expecting to see my silver hatchback parked in the driveway, but the space was empty. I walked into the kitchen ",
-      "key_words": [
-        "father",
-        "dealership",
-        "car",
-        "mistake",
-        "work",
-        "auction"
-      ],
-      "skeleton": "",
-      "topic": "family",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 439,
-      "duration": 106.25
-    },
-    {
       "date": "2026-10-18_071635",
       "title": "My brother sold my childhood piano 🎹🏠 #shorts",
       "niche": "story",
@@ -3402,6 +3371,37 @@
       "narratorGender": "male",
       "words": 457,
       "duration": 106.64
+    },
+    {
+      "date": "2026-12-23_222500",
+      "title": "My Sitter Used My Home Address 🏠📋 #shorts",
+      "niche": "story",
+      "tags": [
+        "babysitter",
+        "mail",
+        "boundaries",
+        "debt",
+        "trust"
+      ],
+      "videoId": "ZDIp3bzDn0I",
+      "tiktokBufferPostId": "6b2c4c2a19ced2050a76f490",
+      "used_ids": [],
+      "narration": "My babysitter used my home address for mail. I only realized it when a thick envelope from a collection agency arrived in the mail yesterday. It was addressed to a woman I did not know, but the return",
+      "premise": "My babysitter used my home address for mail. I only realized it when a thick envelope from a collection agency arrived in the mail yesterday. It was addressed to a woman I did not know, but the return",
+      "key_words": [
+        "babysitter",
+        "mail",
+        "debt",
+        "address",
+        "boundaries",
+        "trust"
+      ],
+      "skeleton": "",
+      "topic": "entitled",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 448,
+      "duration": 100.89
     }
   ]
 }
