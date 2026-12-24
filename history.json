@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-18_071635",
-      "title": "My brother sold my childhood piano 🎹🏠 #shorts",
-      "niche": "story",
-      "tags": [
-        "family",
-        "drama",
-        "estates",
-        "memories",
-        "siblings"
-      ],
-      "videoId": "TyxR1Eir8L0",
-      "tiktokBufferPostId": null,
-      "used_ids": [],
-      "narration": "My brother sold my childhood piano for scrap. I walked into my parents old living room on Saturday morning to start packing, expecting to find the heavy upright instrument against the far wall. Instea",
-      "premise": "My brother sold my childhood piano for scrap. I walked into my parents old living room on Saturday morning to start packing, expecting to find the heavy upright instrument against the far wall. Instea",
-      "key_words": [
-        "piano",
-        "brother",
-        "memory",
-        "betrayal",
-        "estate",
-        "greed"
-      ],
-      "skeleton": "",
-      "topic": "family-drama",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 433,
-      "duration": 109.85
-    },
-    {
       "date": "2026-10-18_080840",
       "title": "My Landlord Added My Dog to the Rent 🐕💸 #shorts",
       "niche": "story",
@@ -3402,6 +3371,37 @@
       "narratorGender": "male",
       "words": 448,
       "duration": 100.89
+    },
+    {
+      "date": "2026-12-24_125706",
+      "title": "My Neighbor Tuned My Piano 🎹🤨 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "piano",
+        "boundaries",
+        "apartment",
+        "story"
+      ],
+      "videoId": "zAESsEmOVb4",
+      "tiktokBufferPostId": "6b2d184ff3f624c49fe1976d",
+      "used_ids": [],
+      "narration": "My neighbor tuned my broken piano. I only found out when I walked into the living room on Tuesday afternoon and heard a rich, perfectly pitched C-major chord echoing through the hallway. Tom lives dir",
+      "premise": "My neighbor tuned my broken piano. I only found out when I walked into the living room on Tuesday afternoon and heard a rich, perfectly pitched C-major chord echoing through the hallway. Tom lives dir",
+      "key_words": [
+        "neighbor",
+        "piano",
+        "apartment",
+        "technician",
+        "boundary",
+        "music"
+      ],
+      "skeleton": "",
+      "topic": "neighbor",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 450,
+      "duration": 102.41
     }
   ]
 }
