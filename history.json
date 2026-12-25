@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-18_080840",
-      "title": "My Landlord Added My Dog to the Rent 🐕💸 #shorts",
-      "niche": "story",
-      "tags": [
-        "landlord",
-        "rent",
-        "dog",
-        "apartment",
-        "fees"
-      ],
-      "videoId": "Yrv6vtSPJac",
-      "tiktokBufferPostId": "6ad4806eae173d6e00f1411b",
-      "used_ids": [],
-      "narration": "My landlord added my dog to the rent. I honestly stared at the online portal invoice for a solid minute on Friday afternoon, trying to figure out why my monthly payment jumped by seventy five dollars.",
-      "premise": "My landlord added my dog to the rent. I honestly stared at the online portal invoice for a solid minute on Friday afternoon, trying to figure out why my monthly payment jumped by seventy five dollars.",
-      "key_words": [
-        "landlord",
-        "dog",
-        "rent",
-        "invoice",
-        "lease",
-        "manager"
-      ],
-      "skeleton": "landlord|money",
-      "topic": "money",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 448,
-      "duration": 99.74
-    },
-    {
       "date": "2026-10-18_104455",
       "title": "My best friend kept my travel journal ✈️📖 #shorts",
       "niche": "story",
@@ -3402,6 +3371,36 @@
       "narratorGender": "male",
       "words": 450,
       "duration": 102.41
+    },
+    {
+      "date": "2026-12-25_124846",
+      "title": "My Best Man Lost My Wedding Bands 💍😬 #shorts",
+      "niche": "story",
+      "tags": [
+        "wedding",
+        "bestman",
+        "family",
+        "drama",
+        "story"
+      ],
+      "videoId": "QiR3XoOWSyo",
+      "tiktokBufferPostId": "6b2e68556a8dfd2bf7c60c68",
+      "used_ids": [],
+      "narration": "My Best Man Lost My Wedding Bands. Leo had volunteered to pick them up from the downtown jeweler on his lunch break since my own work schedule was completely packed. I only found out when he called me",
+      "premise": "My Best Man Lost My Wedding Bands. Leo had volunteered to pick them up from the downtown jeweler on his lunch break since my own work schedule was completely packed. I only found out when he called me",
+      "key_words": [
+        "best man",
+        "rings",
+        "jeweler",
+        "gold",
+        "ceremony"
+      ],
+      "skeleton": "",
+      "topic": "wedding",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 443,
+      "duration": 104.45
     }
   ]
 }
