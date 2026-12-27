@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-19_221206",
-      "title": "My Neighbor Rebuilt My Fence Wrong 🪵😬 #shorts",
-      "niche": "story",
-      "tags": [
-        "neighbor",
-        "fence",
-        "property",
-        "dispute",
-        "story"
-      ],
-      "videoId": "oDL9OpTPmmU",
-      "tiktokBufferPostId": "6ad6981941ade07ddcb6802c",
-      "used_ids": [],
-      "narration": "My neighbor rebuilt my fence wrong. It sounds like a minor annoyance until you realize he shifted the boundary line inward by almost two feet along the entire length of our shared backyard. Arthur sho",
-      "premise": "My neighbor rebuilt my fence wrong. It sounds like a minor annoyance until you realize he shifted the boundary line inward by almost two feet along the entire length of our shared backyard. Arthur sho",
-      "key_words": [
-        "neighbor",
-        "fence",
-        "boundary",
-        "surveyor",
-        "yard",
-        "contractor"
-      ],
-      "skeleton": "",
-      "topic": "neighbor",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 509,
-      "duration": 112.71
-    },
-    {
       "date": "2026-10-20_111532",
       "title": "My Maid of Honor Sold My Dress 👗💔 #shorts",
       "niche": "story",
@@ -3400,6 +3369,38 @@
       "narratorGender": "male",
       "words": 524,
       "duration": 110.2
+    },
+    {
+      "date": "2026-12-27_122006",
+      "title": "My Neighbor Borrowed My Wi-Fi Router 📶🙄 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "wifi",
+        "router",
+        "pettyrevenge",
+        "apartment"
+      ],
+      "videoId": "aE3l9mLYzEM",
+      "tiktokBufferPostId": "6b3104bfbdeb193644b1936f",
+      "used_ids": [],
+      "narration": "My neighbor borrowed my Wi-Fi router. Craig lives across the hall and asked to plug his work laptop into my spare guest access point last month while his fiber line was being repaired by the city. I f",
+      "premise": "My neighbor borrowed my Wi-Fi router. Craig lives across the hall and asked to plug his work laptop into my spare guest access point last month while his fiber line was being repaired by the city. I f",
+      "key_words": [
+        "neighbor",
+        "router",
+        "wifi",
+        "bandwidth",
+        "password",
+        "hallway",
+        "victory"
+      ],
+      "skeleton": "",
+      "topic": "petty-revenge",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 466,
+      "duration": 113.16
     }
   ]
 }
