@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-20_111532",
-      "title": "My Maid of Honor Sold My Dress 👗💔 #shorts",
-      "niche": "story",
-      "tags": [
-        "wedding",
-        "betrayal",
-        "friendship",
-        "drama",
-        "storytime"
-      ],
-      "videoId": "7gIO1x5Gq2E",
-      "tiktokBufferPostId": "6ad74ee931ed850c40de0b93",
-      "used_ids": [],
-      "narration": "My maid of honor sold my dress. I was in the back room of the bridal shop for my final fitting when the consultant broke the news. She asked if I had decided to donate the gown to a charity resale sho",
-      "premise": "My maid of honor sold my dress. I was in the back room of the bridal shop for my final fitting when the consultant broke the news. She asked if I had decided to donate the gown to a charity resale sho",
-      "key_words": [
-        "wedding",
-        "dress",
-        "betrayal",
-        "friendship",
-        "boutique",
-        "loyalty"
-      ],
-      "skeleton": "",
-      "topic": "wedding",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 422,
-      "duration": 86.25
-    },
-    {
       "date": "2026-10-20_212731",
       "title": "My Roommate Subleased My Kitchen 🍳🗝️ #shorts",
       "niche": "story",
@@ -3401,6 +3370,37 @@
       "narratorGender": "male",
       "words": 466,
       "duration": 113.16
+    },
+    {
+      "date": "2026-12-27_214049",
+      "title": "My brother replaced my original garden soil 🪴🤨 #shorts",
+      "niche": "story",
+      "tags": [
+        "family",
+        "garden",
+        "boundaries",
+        "advice",
+        "drama"
+      ],
+      "videoId": "8apKm5IfN84",
+      "tiktokBufferPostId": "6b3187ef463a1e367893804a",
+      "used_ids": [],
+      "narration": "My brother replaced my original garden soil. I only found out when I went to plant my heirloom tomatoes last week and noticed the texture was entirely wrong. It felt like loose sand instead of the ric",
+      "premise": "My brother replaced my original garden soil. I only found out when I went to plant my heirloom tomatoes last week and noticed the texture was entirely wrong. It felt like loose sand instead of the ric",
+      "key_words": [
+        "garden",
+        "soil",
+        "brother",
+        "trust",
+        "property",
+        "tomatoes"
+      ],
+      "skeleton": "",
+      "topic": "AITA",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 424,
+      "duration": 94.61
     }
   ]
 }
