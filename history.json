@@ -1,36 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-20_212731",
-      "title": "My Roommate Subleased My Kitchen 🍳🗝️ #shorts",
-      "niche": "story",
-      "tags": [
-        "roommate",
-        "kitchen",
-        "baker",
-        "lease",
-        "story"
-      ],
-      "videoId": "Jkrw8wGRfFk",
-      "tiktokBufferPostId": "6ad7de39554cd8284990d1e9",
-      "used_ids": [],
-      "narration": "My Roommate Subleased My Kitchen. I honestly thought it was a terrible joke when I walked in on a Tuesday afternoon and found industrial sheet pans stacked on our dining table. Leo had signed a four m",
-      "premise": "My Roommate Subleased My Kitchen. I honestly thought it was a terrible joke when I walked in on a Tuesday afternoon and found industrial sheet pans stacked on our dining table. Leo had signed a four m",
-      "key_words": [
-        "roommate",
-        "kitchen",
-        "baker",
-        "lease",
-        "apartment"
-      ],
-      "skeleton": "",
-      "topic": "roommate",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 416,
-      "duration": 86.86
-    },
-    {
       "date": "2026-10-21_113150",
       "title": "My Uncle Hid My Inheritance In A Toolbox 📦🗝️ #shorts",
       "niche": "story",
@@ -3401,6 +3371,38 @@
       "narratorGender": "male",
       "words": 424,
       "duration": 94.61
+    },
+    {
+      "date": "2026-12-28_150332",
+      "title": "My Neighbor Fixed My Broken Dryer 🧺🤨 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "appliance",
+        "boundaries",
+        "apartment",
+        "conflict"
+      ],
+      "videoId": "Oa0WZmam-gY",
+      "tiktokBufferPostId": "6b327c019efd29bb4719ac3d",
+      "used_ids": [],
+      "narration": "My neighbor fixed my broken dryer. I only found out when I walked into my basement on Tuesday morning and smelled hot wire mixed with damp lint. Arthur lives downstairs and had somehow let himself thr",
+      "premise": "My neighbor fixed my broken dryer. I only found out when I walked into my basement on Tuesday morning and smelled hot wire mixed with damp lint. Arthur lives downstairs and had somehow let himself thr",
+      "key_words": [
+        "neighbor",
+        "dryer",
+        "basement",
+        "laundry",
+        "fuse",
+        "lease",
+        "apartment"
+      ],
+      "skeleton": "",
+      "topic": "revenge",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 534,
+      "duration": 124.28
     }
   ]
 }
