@@ -1,36 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-22_113132",
-      "title": "My baker neighbor stole my custom recipe 🥐🤫 #shorts",
-      "niche": "story",
-      "tags": [
-        "petty",
-        "baking",
-        "revenge",
-        "neighbor",
-        "sourdough"
-      ],
-      "videoId": "4A89MhVjSZk",
-      "tiktokBufferPostId": "6ad9f6beb3b4a1914c97461c",
-      "used_ids": [],
-      "narration": "My baker neighbor stole my custom recipe. I spent months perfecting my sourdough starter, keeping the exact hydration ratio and fermentation temperature a secret in my own kitchen. Sarah lived next do",
-      "premise": "My baker neighbor stole my custom recipe. I spent months perfecting my sourdough starter, keeping the exact hydration ratio and fermentation temperature a secret in my own kitchen. Sarah lived next do",
-      "key_words": [
-        "sourdough",
-        "bakery",
-        "flour",
-        "neighbor",
-        "recipe"
-      ],
-      "skeleton": "",
-      "topic": "petty-revenge",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 439,
-      "duration": 95.83
-    },
-    {
       "date": "2026-10-22_212348",
       "title": "My Neighbor Used My Electricity 🔌🏡 #shorts",
       "niche": "story",
@@ -3403,6 +3373,37 @@
       "narratorGender": "male",
       "words": 445,
       "duration": 96.71
+    },
+    {
+      "date": "2026-12-29_225631",
+      "title": "My Neighbor Fixed My Broken Gate 🚪🤨 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "property",
+        "fence",
+        "boundary",
+        "mistake"
+      ],
+      "videoId": "ai9_YdSU5rc",
+      "tiktokBufferPostId": "6b343ca88c7ad6599ffef6ed",
+      "used_ids": [],
+      "narration": "My Neighbor Fixed My Broken Gate. I only found out when I walked out to take out the trash on Monday morning and noticed the rusted latch had been entirely replaced with heavy black iron. Arthur lives",
+      "premise": "My Neighbor Fixed My Broken Gate. I only found out when I walked out to take out the trash on Monday morning and noticed the rusted latch had been entirely replaced with heavy black iron. Arthur lives",
+      "key_words": [
+        "neighbor",
+        "gate",
+        "fence",
+        "property",
+        "ladder",
+        "paint"
+      ],
+      "skeleton": "",
+      "topic": "never-again",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 469,
+      "duration": 100.98
     }
   ]
 }
