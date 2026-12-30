@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-23_112050",
-      "title": "My Sitter Sublet My Spare Bedroom 🧳🔑 #shorts",
-      "niche": "story",
-      "tags": [
-        "story",
-        "revenge",
-        "babysitter",
-        "apartment",
-        "confession"
-      ],
-      "videoId": "2ndpB4GUBVI",
-      "tiktokBufferPostId": "6adb44e7c3741d7d48c87033",
-      "used_ids": [],
-      "narration": "My Sitter Sublet My Spare Bedroom. I only discovered it because I came home a day early from my work conference in Chicago and found a complete stranger making coffee in my kitchen. Clara had been wat",
-      "premise": "My Sitter Sublet My Spare Bedroom. I only discovered it because I came home a day early from my work conference in Chicago and found a complete stranger making coffee in my kitchen. Clara had been wat",
-      "key_words": [
-        "sitter",
-        "sublet",
-        "roommate",
-        "locksmith",
-        "house",
-        "money"
-      ],
-      "skeleton": "",
-      "topic": "revenge",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 423,
-      "duration": 89.64
-    },
-    {
       "date": "2026-10-23_211527",
       "title": "My Intern Stole My Desk Setup 🖥️💼 #shorts",
       "niche": "story",
@@ -3404,6 +3373,37 @@
       "narratorGender": "male",
       "words": 416,
       "duration": 89.11
+    },
+    {
+      "date": "2026-12-30_230523",
+      "title": "My Aunt Replaced My Wedding Plates 🍽️😬 #shorts",
+      "niche": "story",
+      "tags": [
+        "family",
+        "boundaries",
+        "relatives",
+        "home",
+        "story"
+      ],
+      "videoId": "aMe72v-Em_M",
+      "tiktokBufferPostId": "6b3590452d966fc1e3e18909",
+      "used_ids": [],
+      "narration": "My aunt replaced my wedding plates. I only found out when I pulled a stoneware bowl from the top shelf to make oatmeal on Tuesday morning and noticed the glaze was completely wrong. My wife and I spen",
+      "premise": "My aunt replaced my wedding plates. I only found out when I pulled a stoneware bowl from the top shelf to make oatmeal on Tuesday morning and noticed the glaze was completely wrong. My wife and I spen",
+      "key_words": [
+        "aunt",
+        "plates",
+        "kitchen",
+        "storage",
+        "dishes",
+        "family"
+      ],
+      "skeleton": "",
+      "topic": "family-drama",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 449,
+      "duration": 103.39
     }
   ]
 }
