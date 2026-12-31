@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-24_104057",
-      "title": "My Sister Forgot My Wedding 📅💒 #shorts",
-      "niche": "story",
-      "tags": [
-        "relationship",
-        "family",
-        "wedding",
-        "boundaries",
-        "story"
-      ],
-      "videoId": "KvtYO0FMOY8",
-      "tiktokBufferPostId": "6adc8cc28b3d437ddcb3615d",
-      "used_ids": [],
-      "narration": "My Sister Forgot My Wedding. It sounds impossible when you consider she was supposed to be my maid of honor. But Clara genuinely scheduled a weekend trip to a yoga retreat three states away for the ex",
-      "premise": "My Sister Forgot My Wedding. It sounds impossible when you consider she was supposed to be my maid of honor. But Clara genuinely scheduled a weekend trip to a yoga retreat three states away for the ex",
-      "key_words": [
-        "sister",
-        "wedding",
-        "maid of honor",
-        "yoga retreat",
-        "cousin",
-        "boundaries"
-      ],
-      "skeleton": "",
-      "topic": "relationship",
-      "topic_source": "genre-rotation",
-      "narratorGender": "female",
-      "words": 429,
-      "duration": 92.65
-    },
-    {
       "date": "2026-10-24_203230",
       "title": "My Cleaner Sublet My Garage 🚗🔑 #shorts",
       "niche": "story",
@@ -3404,6 +3373,37 @@
       "narratorGender": "male",
       "words": 461,
       "duration": 99.48
+    },
+    {
+      "date": "2026-12-31_230315",
+      "title": "My best friend stole my creative idea 🎨📉 #shorts",
+      "niche": "story",
+      "tags": [
+        "friendship",
+        "career",
+        "betrayal",
+        "business",
+        "integrity"
+      ],
+      "videoId": "ANuAVGS8SWY",
+      "tiktokBufferPostId": "6b36e0517dc5efb273ec9a08",
+      "used_ids": [],
+      "narration": "My best friend stole my creative idea. We have been working together on a small freelance design project for months. I trusted him with the initial pitch deck while I was out of town visiting my paren",
+      "premise": "My best friend stole my creative idea. We have been working together on a small freelance design project for months. I trusted him with the initial pitch deck while I was out of town visiting my paren",
+      "key_words": [
+        "friendship",
+        "design",
+        "freelance",
+        "betrayal",
+        "client",
+        "credit"
+      ],
+      "skeleton": "",
+      "topic": "friendship",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 430,
+      "duration": 91.17
     }
   ]
 }
