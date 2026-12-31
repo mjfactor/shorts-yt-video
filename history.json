@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-23_211527",
-      "title": "My Intern Stole My Desk Setup 🖥️💼 #shorts",
-      "niche": "story",
-      "tags": [
-        "workplace",
-        "office",
-        "intern",
-        "career",
-        "drama"
-      ],
-      "videoId": "xPaJwP8ABvY",
-      "tiktokBufferPostId": "6adbd0779acae620d81bbc1d",
-      "used_ids": [],
-      "narration": "My intern stole my entire desk setup. I honestly thought he was just being helpful when he offered to reorganize my workstation while I was out for a dental appointment last Tuesday. I had been strugg",
-      "premise": "My intern stole my entire desk setup. I honestly thought he was just being helpful when he offered to reorganize my workstation while I was out for a dental appointment last Tuesday. I had been strugg",
-      "key_words": [
-        "intern",
-        "desk",
-        "office",
-        "coworker",
-        "manager",
-        "transfer"
-      ],
-      "skeleton": "",
-      "topic": "workplace",
-      "topic_source": "genre-rotation",
-      "narratorGender": "male",
-      "words": 435,
-      "duration": 100.35
-    },
-    {
       "date": "2026-10-24_104057",
       "title": "My Sister Forgot My Wedding 📅💒 #shorts",
       "niche": "story",
@@ -3404,6 +3373,37 @@
       "narratorGender": "male",
       "words": 449,
       "duration": 103.39
+    },
+    {
+      "date": "2026-12-31_133903",
+      "title": "My landlord kept my security deposit 🏠💸 #shorts",
+      "niche": "story",
+      "tags": [
+        "money",
+        "landlord",
+        "rent",
+        "legal",
+        "tenancy"
+      ],
+      "videoId": "6NZYwFrUvso",
+      "tiktokBufferPostId": "6b365d250ddb17bb3e71f57e",
+      "used_ids": [],
+      "narration": "My landlord kept my security deposit. He sent me an itemized list of deductions last Monday that looked like a work of fiction. I lived in that apartment for three years and left it in better shape th",
+      "premise": "My landlord kept my security deposit. He sent me an itemized list of deductions last Monday that looked like a work of fiction. I lived in that apartment for three years and left it in better shape th",
+      "key_words": [
+        "landlord",
+        "deposit",
+        "lease",
+        "smoke",
+        "money",
+        "records"
+      ],
+      "skeleton": "",
+      "topic": "money",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 461,
+      "duration": 99.48
     }
   ]
 }
