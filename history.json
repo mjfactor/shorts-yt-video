@@ -1,37 +1,6 @@
 {
   "story": [
     {
-      "date": "2026-10-25_204011",
-      "title": "My Sister Used My Garage As A Storage Locker 📦🗝️ #shorts",
-      "niche": "story",
-      "tags": [
-        "family",
-        "boundaries",
-        "storage",
-        "moving",
-        "drama"
-      ],
-      "videoId": "rmTcx1Ab8WE",
-      "tiktokBufferPostId": "6ade6b1cbd33ce99c38e6791",
-      "used_ids": [],
-      "narration": "My Garage Was Not A Storage Locker. I only realized the true scale of it when I came home early from my shift at the water plant last Tuesday. I wanted to park my car out of the midday sun for once. B",
-      "premise": "My Garage Was Not A Storage Locker. I only realized the true scale of it when I came home early from my shift at the water plant last Tuesday. I wanted to park my car out of the midday sun for once. B",
-      "key_words": [
-        "sister",
-        "garage",
-        "storage",
-        "boxes",
-        "truck",
-        "apartment"
-      ],
-      "skeleton": "",
-      "topic": "family-drama",
-      "topic_source": "genre-rotation",
-      "narratorGender": "male",
-      "words": 523,
-      "duration": 119.95
-    },
-    {
       "date": "2026-10-26_223143",
       "title": "My Friend Traded My Coin Collection 🪙📉 #shorts",
       "niche": "story",
@@ -3402,6 +3371,38 @@
       "narratorGender": "male",
       "words": 563,
       "duration": 125.43
+    },
+    {
+      "date": "2027-01-02_124718",
+      "title": "My Neighbor Is Paying My Electric Bill ⚡🤔 #shorts",
+      "niche": "story",
+      "tags": [
+        "neighbor",
+        "utilities",
+        "money",
+        "apartment",
+        "story"
+      ],
+      "videoId": "F45aV5IIcl0",
+      "tiktokBufferPostId": "6b38f39b392b2fb2d346f30b",
+      "used_ids": [],
+      "narration": "My neighbor is paying my electric bill. I only found out when I logged into the utility portal on Monday afternoon to check for an outage update. My balance showed zero dollars, and the history tab co",
+      "premise": "My neighbor is paying my electric bill. I only found out when I logged into the utility portal on Monday afternoon to check for an outage update. My balance showed zero dollars, and the history tab co",
+      "key_words": [
+        "neighbor",
+        "electric",
+        "bill",
+        "utility",
+        "apartment",
+        "money",
+        "agreement"
+      ],
+      "skeleton": "neighbor|money",
+      "topic": "neighbor",
+      "topic_source": "genre-rotation",
+      "narratorGender": "male",
+      "words": 456,
+      "duration": 101.88
     }
   ]
 }
